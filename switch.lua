@@ -1,6 +1,6 @@
 -- ChatGPT for macOS, with Chat, Work and Codex in one window.
 local modifiers = {"alt", "cmd"}
-local shortcuts = {g = "1", c = "3"} -- custom key -> native Control + number
+local shortcuts = {g = "g", c = "c"} -- custom key -> Control + Option + key in keybindings.json
 
 local function chatGPT()
     local app = hs.application.frontmostApplication()
@@ -10,11 +10,11 @@ local function chatGPT()
 end
 
 local keys = {}
-for key, number in pairs(shortcuts) do
+for key, target in pairs(shortcuts) do
     keys[key] = hs.hotkey.new(modifiers, key, function()
         local app = chatGPT()
         if app then
-            hs.eventtap.keyStroke({"ctrl"}, number, 10000, app)
+            hs.eventtap.keyStroke({"ctrl", "alt"}, target, 10000, app)
         end
     end)
 end
