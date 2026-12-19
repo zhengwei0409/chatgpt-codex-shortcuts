@@ -11,7 +11,7 @@
 
 将 keybindings.json 放到 ~/.codex/ 目录。如果已有此文件，请将两个条目合并到原有 JSON 数组，保留其他设置。退出并重新打开 ChatGPT 后，先测试表格中间一列。
 
-这里使用 ChatGPT 桌面版的内部命令 switchToMode1 和 switchToMode3。不同版本可能更改或停用这些命令。如果没有切换模式，请检查 App 的 Keyboard Shortcuts 设置。
+这里使用 ChatGPT 桌面版的内部命令 switchToChatGpt 和 switchToMode3。不同版本可能更改或停用这些命令。如果没有切换模式，请检查 App 的 Keyboard Shortcuts 设置。
 
 ## Hammerspoon 设置
 

@@ -1,4 +1,4 @@
 [
-  {"command": "switchToMode1", "key": "Ctrl+Alt+G"},
+  {"command": "switchToChatGpt", "key": "Ctrl+Alt+G"},
   {"command": "switchToMode3", "key": "Ctrl+Alt+C"}
 ]
